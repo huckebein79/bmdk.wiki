@@ -12,3 +12,8 @@ docker-compose up --build 2>&1 | tee debug.log
 ```shell
 kubectl logs "<pod-name>"
 ```
+
+### Open shell of pod
+```shell
+kubectl exec --stdin --tty "<pods>" -- sh
+```
