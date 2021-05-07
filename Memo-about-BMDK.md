@@ -7,3 +7,8 @@ az aks get-credentials --resource-group "<resource-group-name>" --name "<cluster
 ```shell
 docker-compose up --build 2>&1 | tee debug.log
 ```
+
+### Watch log of pod with kubectl
+```shell
+kubectl logs "<pod-name>"
+```
