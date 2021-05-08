@@ -17,3 +17,8 @@ kubectl logs "<pod-name>"
 ```shell
 kubectl exec --stdin --tty "<pods>" -- sh
 ```
+
+### Meta-repository
+```
+https://github.com/mateodelnorte/meta
+```
